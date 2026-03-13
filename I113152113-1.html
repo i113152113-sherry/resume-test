@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>簡單履歷</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Microsoft JhengHei", Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6fb;
+      color: #333;
+      line-height: 1.7;
+      padding: 30px 15px;
+    }
+
+    .resume {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    .header {
+      background: linear-gradient(135deg, #4f7cff, #7aa8ff);
+      color: white;
+      padding: 32px 28px;
+    }
+
+    .header h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      font-size: 1rem;
+      opacity: 0.95;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+    }
+
+    .sidebar {
+      background: #eef3ff;
+      padding: 24px;
+      border-right: 1px solid #dbe4ff;
+    }
+
+    .main {
+      padding: 24px 28px;
+    }
+
+    .section {
+      margin-bottom: 26px;
+    }
+
+    .section h2 {
+      font-size: 1.15rem;
+      color: #3559c7;
+      margin-bottom: 10px;
+      border-left: 5px solid #5c84ff;
+      padding-left: 10px;
+    }
+
+    .info-item,
+    .skill-item,
+    .project-item,
+    .edu-item {
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #dfe8ff;
+      color: #2747a3;
+      padding: 6px 10px;
+      border-radius: 999px;
+      margin: 4px 6px 0 0;
+      font-size: 0.92rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 10px;
+      background: #4f7cff;
+      color: white;
+      cursor: pointer;
+      transition: 0.25s;
+    }
+
+    .btn:hover {
+      background: #3559c7;
+    }
+
+    .highlight {
+      background: #fff3b0;
+      transition: background 0.4s;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        border-right: none;
+        border-bottom: 1px solid #dbe4ff;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <div class="header">
+      <h1>王小明</h1>
+      <p>學生履歷 ｜ 學號：I113152113</p>
+    </div>
+
+    <div class="content">
+      <aside class="sidebar">
+        <div class="section">
+          <h2>基本資料</h2>
+          <div class="info-item"><strong>姓名：</strong>王小明</div>
+          <div class="info-item"><strong>學號：</strong>I113152113</div>
+          <div class="info-item"><strong>Email：</strong>example@mail.com</div>
+          <div class="info-item"><strong>電話：</strong>0912-345-678</div>
+          <div class="info-item"><strong>地址：</strong>台灣</div>
+        </div>
+
+        <div class="section">
+          <h2>技能</h2>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">C++</span>
+          <span class="tag">Python</span>
+        </div>
+
+        <div class="section">
+          <h2>語言能力</h2>
+          <div class="info-item">中文：精通</div>
+          <div class="info-item">英文：中等</div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="section" id="about">
+          <h2>自我介紹</h2>
+          <p>
+            我是一位認真負責的學生，對程式設計與網頁開發有濃厚興趣，樂於學習新技術，
+            也喜歡透過專題與實作累積經驗。希望未來能持續提升自己的開發能力，
+            並將所學應用在實際問題上。
+          </p>
+          <button class="btn" onclick="highlightAbout()">強調自我介紹</button>
+        </div>
+
+        <div class="section">
+          <h2>學歷</h2>
+          <div class="edu-item">
+            <strong>OO大學｜資訊相關科系</strong><br>
+            2024 - 至今
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>專題 / 經驗</h2>
+          <div class="project-item">
+            <strong>個人網頁製作</strong>
+            <ul>
+              <li>使用 HTML、CSS 建立簡單個人網站。</li>
+              <li>練習版面設計、排版與色彩搭配。</li>
+            </ul>
+          </div>
+          <div class="project-item">
+            <strong>程式設計課程作業</strong>
+            <ul>
+              <li>使用 C++ 或 Python 完成基礎演算法與資料處理練習。</li>
+              <li>培養邏輯思考與除錯能力。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>求職目標</h2>
+          <p>
+            希望未來能朝前端開發、軟體工程或資訊技術相關領域發展，持續累積實務能力。
+          </p>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function highlightAbout() {
+      const about = document.getElementById("about");
+      about.classList.add("highlight");
+
+      setTimeout(() => {
+        about.classList.remove("highlight");
+      }, 1500);
+    }
+  </script>
+</body>
+</html>
